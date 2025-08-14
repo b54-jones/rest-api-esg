@@ -1,0 +1,6 @@
+- Used CSVToBeanBuilder to process csv data directly into my model class so I can catch immediately if its the wrong format
+- Followed a Single Responsibility principle by having separate Controller, Service, Repository classes
+- Makes for easier testing, not really an issue now but could be if the application expanded
+- Used a GlobalExceptionHandler rather than giving each endpoint it's own error response, to make it easier to expand in future and provide consistent responses
+- Used Mocking in the service test to make sure I'm only testing the service class.
+- Didn't use mocking in integration test because it is testing the entire application, not just one class.
